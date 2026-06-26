@@ -1,0 +1,6 @@
+{
+  "name": "성경 캐릭터 발표 룰렛",
+  "description": "초등학교 저학년 맞춤형 성경 캐릭터 테마 학급 발표자 추첨 룰렛입니다. 아기자기한 캐릭터 애니메이션, 박진감 넘치는 효과음, 신나는 빵빠레 축하와 반응형 웹 디자인을 지원합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

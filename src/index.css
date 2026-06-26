@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Gaegu", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: "Gaegu", var(--font-sans);
+  background-color: #FFFBEB;
+}
+
+/* Beautiful scrollbar customized for Gaegu theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: #FEF08A;
+  border-radius: 9999px;
+  border: 2px solid #FFFDF5;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FDE047;
+}
